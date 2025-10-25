@@ -1,0 +1,7 @@
+.venv
+**/__pycache__
+exports
+temp*.py
+mini.txt
+full.txt
+.sessionid
